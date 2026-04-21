@@ -9,6 +9,7 @@ from app.REST.data.database import Base, engine
 def create_tables() -> None:
     import app.identity.model.user_orm  # noqa: F401
     import app.identity.model.user_session_orm  # noqa: F401
+    import app.notifications.model.notification_orm  # noqa: F401
 
     Base.metadata.create_all(bind=engine)
 
