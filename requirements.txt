@@ -3,3 +3,6 @@ uvicorn
 sqlalchemy
 pydantic[email]
 psycopg[binary]
+pytest
+httpx
+requests
